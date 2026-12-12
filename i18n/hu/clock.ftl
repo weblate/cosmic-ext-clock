@@ -1,0 +1,11 @@
+clock = Óra
+menu-settings = Beállítások…
+menu-about = Az Óra névjegye…
+settings-title = Beállítások
+settings-appearance = Megjelenés
+settings-theme = Téma
+match-desktop = Rendszertéma
+dark = Sötét
+light = Világos
+settings-reset-all = Összes beállítás visszaállítása
+website = Weboldal
